@@ -1,4 +1,4 @@
-**# Customer Area**
+# Customer Area
 ## Home page
 ![Home](https://user-images.githubusercontent.com/95912466/181804559-ddc48a7a-0813-4828-b224-783fabbdea56.png)
 ## Men page
