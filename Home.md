@@ -23,3 +23,14 @@
 ### Delete Product type
 ![Deleteproducttype](https://user-images.githubusercontent.com/95912466/181806219-48eee213-13d3-4c21-856c-b463c5b4a9a2.png)
 
+## Product 
+### Index page
+![product](https://user-images.githubusercontent.com/95912466/181807865-bd1c5b54-96c1-4b21-ad20-e744d3173cac.png)
+### Add product
+![Add product](https://user-images.githubusercontent.com/95912466/181807964-b74044eb-aec4-485f-a5f6-53eafb329c00.png)
+### Edit product
+![editproduct](https://user-images.githubusercontent.com/95912466/181807976-82c6a493-d9bd-4dbe-ba6d-58389eefe35a.png)
+### Delete product
+![deleteproduct](https://user-images.githubusercontent.com/95912466/181807994-457ad034-ecfa-4d16-9b33-c7a21f9e2bd7.png)
+
+
